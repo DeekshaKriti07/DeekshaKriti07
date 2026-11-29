@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35574068/README.md)
+[README.md](https://github.com/user-attachments/files/35574085/README.md)
 <div align="center">
   <img src="./assets/intro.svg?v=1" alt="Deeksha Kriti K — Aspiring AI Engineer, Generative AI and Full-Stack Developer" width="100%" />
 </div>
