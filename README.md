@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35576705/README.md)
 ## Table of Contents
 
 - [01. Intro](#sec-intro)
