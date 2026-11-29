@@ -1,31 +1,53 @@
-[README.md](https://github.com/user-attachments/files/35573638/README.md)
-<p align="center">
-  <img src="./assets/intro.svg?v=1" alt="Deeksha Kriti K — Aspiring AI Engineer" width="100%" />
-</p>
+[README.md](https://github.com/user-attachments/files/35573997/README.md)
+<div align="center">
+  <img src="./assets/intro.svg?v=1" alt="Deeksha Kriti K — Aspiring AI Engineer, Generative AI and Full-Stack Developer" width="100%" />
+</div>
 
-<p align="center">
-  <img src="./assets/right-now.svg?v=1" alt="Right now: building, learning and reading" width="100%" />
-</p>
+<br />
 
-<p align="center">
-  <img src="./assets/toolkit.svg?v=1" alt="My tech stack" width="100%" />
-</p>
+<div align="center">
+  <img src="./assets/right-now.svg?v=1" alt="What Deeksha Kriti K is building, learning, and reading right now" width="100%" />
+</div>
 
-<p align="center">
-  <img src="./assets/card.svg?v=1" alt="My trading card with three fun facts" width="400" />
-</p>
+<br />
 
-## Projects
+<div align="center">
+  <img src="./assets/toolkit.svg?v=1" alt="Deeksha Kriti K Technical Toolkit" width="100%" />
+</div>
 
-| Project | What it is | Link |
-|---|---|---|
-| **RuralDoc AI** | An offline-first AI health-information and symptom-triage assistant designed for rural communities. | [Live demo](https://ruraldoc-ai-qigo.onrender.com/) |
-| **CampusLink** | A student collaboration platform connecting students through skills, projects and campus opportunities. | Repository coming soon |
-| **Personal Portfolio** | My developer portfolio showcasing my skills, projects and technical journey. | [Visit](https://deeksha-kriti-portfolio.onrender.com/) |
+<br />
 
-<p align="center">
-  <img src="./assets/say-hi.svg?v=1" alt="Say hi" width="100%" />
-</p>
+<div align="center">
+  <img src="./assets/github-stats.svg?v=1" alt="Deeksha Kriti K GitHub Stats — Stars, Forks, and Contributions" width="100%" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/activity-map.svg?v=1" alt="Deeksha Kriti K GitHub Activity Map" width="100%" />
+</div>
+
+<br />
+
+## Featured Projects
+
+| Project | Description | Link |
+| :--- | :--- | :--- |
+| **RuralDoc AI** | An offline-first AI health-information and symptom-triage assistant designed for rural communities. | [https://ruraldoc-ai-qigo.onrender.com/](https://ruraldoc-ai-qigo.onrender.com/) |
+| **CampusLink** | A student collaboration platform connecting students through skills, projects and campus opportunities. | GitHub repository to be added. |
+| **Personal Portfolio** | My developer portfolio showcasing my skills, projects and technical journey. | [https://deeksha-kriti-portfolio.onrender.com/](https://deeksha-kriti-portfolio.onrender.com/) |
+
+<br />
+
+<div align="center">
+  <img src="./assets/card.svg?v=1" alt="Deeksha Kriti K Developer Trading Card" width="100%" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/say-hi.svg?v=1" alt="Say Hi to Deeksha Kriti K" width="100%" />
+</div>
 
 <p align="center">
   <a href="https://github.com/DeekshaKriti07">GitHub</a> ·
