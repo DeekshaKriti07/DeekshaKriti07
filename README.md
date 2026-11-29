@@ -1,57 +1,20 @@
-[README.md](https://github.com/user-attachments/files/35574085/README.md)
-<div align="center">
-  <img src="./assets/intro.svg?v=1" alt="Deeksha Kriti K — Aspiring AI Engineer, Generative AI and Full-Stack Developer" width="100%" />
-</div>
+[README.md](https://github.com/user-attachments/files/35574249/README.md)
+![Deeksha Kriti K, Aspiring AI Engineer: intro](assets/intro.svg?v=1)
 
-<br />
+![Right now: building, learning and reading](assets/right-now.svg?v=1)
 
-<div align="center">
-  <img src="./assets/right-now.svg?v=1" alt="What Deeksha Kriti K is building, learning, and reading right now" width="100%" />
-</div>
+![Toolkit: Java, Python, JavaScript, HTML, CSS, React, Node.js, Express.js, LLMs, RAG, Agentic AI, AI Agents, Ollama, MySQL, PostgreSQL, Firebase, Neon, Git, GitHub, IntelliJ IDEA, REST APIs](assets/toolkit.svg?v=1)
 
-<br />
+![Deeksha Kriti K trading card with three fun facts](assets/card.svg?v=1)
 
-<div align="center">
-  <img src="./assets/toolkit.svg?v=1" alt="Deeksha Kriti K Technical Toolkit" width="100%" />
-</div>
+## Projects
 
-<br />
+| Project | What it is | Link |
+| --- | --- | --- |
+| **RuralDoc AI** | An offline-first AI health-information and symptom-triage assistant designed for rural communities. | [Live demo](https://ruraldoc-ai-qigo.onrender.com/) |
+| **CampusLink** | A student collaboration platform connecting students through skills, projects and campus opportunities. | Repository coming soon |
+| **Personal Portfolio** | My developer portfolio showcasing my skills, projects and technical journey. | [Visit site](https://deeksha-kriti-portfolio.onrender.com/) |
 
-<div align="center">
-  <img src="./assets/github-stats.svg?v=1" alt="Deeksha Kriti K GitHub Stats — Stars, Forks, and Contributions" width="100%" />
-</div>
+![Say hi: GitHub, LinkedIn, portfolio and email](assets/say-hi.svg?v=1)
 
-<br />
-
-<div align="center">
-  <img src="./assets/activity-map.svg?v=1" alt="Deeksha Kriti K GitHub Activity Map" width="100%" />
-</div>
-
-<br />
-
-## Featured Projects
-
-| Project | Description | Link |
-| :--- | :--- | :--- |
-| **RuralDoc AI** | An offline-first AI health-information and symptom-triage assistant designed for rural communities. | [https://ruraldoc-ai-qigo.onrender.com/](https://ruraldoc-ai-qigo.onrender.com/) |
-| **CampusLink** | A student collaboration platform connecting students through skills, projects and campus opportunities. | GitHub repository to be added. |
-| **Personal Portfolio** | My developer portfolio showcasing my skills, projects and technical journey. | [https://deeksha-kriti-portfolio.onrender.com/](https://deeksha-kriti-portfolio.onrender.com/) |
-
-<br />
-
-<div align="center">
-  <img src="./assets/card.svg?v=1" alt="Deeksha Kriti K Developer Trading Card" width="100%" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="./assets/say-hi.svg?v=1" alt="Say Hi to Deeksha Kriti K" width="100%" />
-</div>
-
-<p align="center">
-  <a href="https://github.com/DeekshaKriti07">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/deeksha-kriti-988498391/">LinkedIn</a> ·
-  <a href="https://deeksha-kriti-portfolio.onrender.com/">Portfolio</a> ·
-  <a href="mailto:deekshakriti07@gmail.com">deekshakriti07@gmail.com</a>
-</p>
+[GitHub](https://github.com/DeekshaKriti07) | [LinkedIn](https://www.linkedin.com/in/deeksha-kriti-988498391/) | [Portfolio](https://deeksha-kriti-portfolio.onrender.com/) | [Email](mailto:deekshakriti07@gmail.com)
