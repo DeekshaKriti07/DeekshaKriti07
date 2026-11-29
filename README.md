@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35574817/README.md)
+[README.md](https://github.com/user-attachments/files/35574947/README.md)
 ![Deeksha Kriti K, Aspiring AI Engineer: intro](assets/intro.svg?v=2)
 
 ![Right now: building, learning and reading](assets/right-now.svg?v=2)
