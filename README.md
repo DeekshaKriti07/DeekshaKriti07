@@ -1,4 +1,4 @@
-[Uploading README.md…]()
+[README.md](https://github.com/user-attachments/files/35744229/README.md)
 <p align="center">
   <img src="./assets/intro.svg?v=2" alt="Deeksha Kriti K — Aspiring AI Engineer" width="100%" />
 </p>
