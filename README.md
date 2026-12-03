@@ -1,136 +1,95 @@
-<a id="sec-top"></a>
+[README (1).md](https://github.com/user-attachments/files/35779137/README.1.md)
+<a id="top"></a>
 <div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-banner-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-banner.svg?v=9" /><img src="./assets/nav-banner.svg?v=9" alt="Deeksha Kriti K — Editorial Profile Index" width="100%" /></picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bq-hero-dark.svg?v=4" />
+    <img src="./assets/bq-hero.svg?v=4" alt="Deeksha Kriti K, Aspiring AI Engineer, Generative AI and Full-Stack Developer" width="100%" />
+  </picture>
 </div>
 
-<table width="100%">
-  <tr>
-    <td align="center"><a href="#sec-intro"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-01-intro-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-01-intro.svg?v=9" /><img src="./assets/nav-01-intro.svg?v=9" alt="01 Intro" width="84" /></picture></a></td>
-    <td align="center"><a href="#sec-right-now"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-02-focus-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-02-focus.svg?v=9" /><img src="./assets/nav-02-focus.svg?v=9" alt="02 Focus" width="84" /></picture></a></td>
-    <td align="center"><a href="#sec-toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-03-toolkit-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-03-toolkit.svg?v=9" /><img src="./assets/nav-03-toolkit.svg?v=9" alt="03 Stack" width="84" /></picture></a></td>
-    <td align="center"><a href="#sec-github-stats"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-04-stats-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-04-stats.svg?v=9" /><img src="./assets/nav-04-stats.svg?v=9" alt="04 Stats" width="84" /></picture></a></td>
-    <td align="center"><a href="#sec-language-usage"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-05-langs-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-05-langs.svg?v=9" /><img src="./assets/nav-05-langs.svg?v=9" alt="05 Langs" width="84" /></picture></a></td>
-    <td align="center"><a href="#sec-projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-06-projects-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-06-projects.svg?v=9" /><img src="./assets/nav-06-projects.svg?v=9" alt="06 Work" width="84" /></picture></a></td>
-    <td align="center"><a href="#sec-ai-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-07-blueprint-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-07-blueprint.svg?v=9" /><img src="./assets/nav-07-blueprint.svg?v=9" alt="07 RAG" width="84" /></picture></a></td>
-    <td align="center"><a href="#sec-craft-pillars"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-08-craft-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-08-craft.svg?v=9" /><img src="./assets/nav-08-craft.svg?v=9" alt="08 Craft" width="84" /></picture></a></td>
-    <td align="center"><a href="#sec-say-hi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-09-connect-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-09-connect.svg?v=9" /><img src="./assets/nav-09-connect.svg?v=9" alt="09 Connect" width="84" /></picture></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://deeksha-kriti-portfolio.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-live-6E0040?style=for-the-badge&labelColor=00003F&color=6E0040" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/deeksha-kriti-988498391/"><img src="https://img.shields.io/badge/LinkedIn-connect-F94444?style=for-the-badge&logo=linkedin&logoColor=00003F&labelColor=FAECB1&color=F94444" alt="LinkedIn" /></a>
+  <a href="mailto:deekshakriti07@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hi-E181C5?style=for-the-badge&logo=gmail&logoColor=00003F&labelColor=F6C4E2&color=E181C5" alt="Email" /></a>
+</p>
 
-<a id="sec-intro"></a>
+### About me
+
+I'm a B.E. Computer Science student at Sri Shakthi Institute of Engineering and Technology, building **Generative AI**, **Agentic AI**, and **full-stack** applications that solve real problems. My work spans **healthcare access** (RuralDoc AI), **campus collaboration** (CampusLink), and my own **developer portfolio**, using Python, React, Node.js, PostgreSQL, RAG, and Ollama.
+
+I'm looking for **internships** in AI and software development. Feel free to reach out.
+
+<div align="center"><img src="./assets/bq-ribbon.svg" alt="" width="100%" /></div>
+
 <div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/intro.svg?v=9" /><img src="./assets/intro.svg?v=9" alt="Deeksha Kriti K — Developer Folio" width="100%" /></picture>
-</div>
-
-<br />
-
-<a id="sec-right-now"></a>
-<div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/right-now-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/right-now.svg?v=9" /><img src="./assets/right-now.svg?v=9" alt="Right Now — Building, Learning, Reading" width="100%" /></picture>
-</div>
-
-<br />
-
-<a id="sec-toolkit"></a>
-<div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/toolkit.svg?v=9" /><img src="./assets/toolkit.svg?v=9" alt="Technical Toolkit — 21 Mechanical Keycaps" width="100%" /></picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bq-now-dark.svg?v=4" />
+    <img src="./assets/bq-now.svg?v=4" alt="Right now: building RuralDoc AI, CampusLink and a portfolio; learning Generative AI and Agentic AI; reading technical documentation" width="100%" />
+  </picture>
 </div>
 
 <br />
 
-<a id="sec-github-stats"></a>
 <div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/github-stats.svg?v=9" /><img src="./assets/github-stats.svg?v=9" alt="GitHub Stats — Public Repos, Codebase Volume, Contributions" width="100%" /></picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bq-toolkit-dark.svg?v=4" />
+    <img src="./assets/bq-toolkit.svg?v=4" alt="Toolkit: Java, Python, JavaScript, HTML, CSS, React, Node.js, Express.js, LLMs, RAG, Agentic AI, AI Agents, Ollama, MySQL, PostgreSQL, Firebase, Neon, Git, GitHub, IntelliJ IDEA, REST APIs" width="100%" />
+  </picture>
+</div>
+
+<div align="center"><img src="./assets/bq-ribbon.svg" alt="" width="100%" /></div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bq-stats-dark.svg?v=4" />
+    <img src="./assets/bq-stats.svg?v=4" alt="10 public repositories, 63 contributions in the last 12 months, 5 languages, 1.33 MB of code" width="100%" />
+  </picture>
 </div>
 
 <br />
 
-<a id="sec-activity-map"></a>
 <div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-map-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/activity-map.svg?v=9" /><img src="./assets/activity-map.svg?v=9" alt="3D Isometric Contribution Relief Skyline" width="100%" /></picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bq-languages-dark.svg?v=4" />
+    <img src="./assets/bq-languages.svg?v=4" alt="Languages: JavaScript 52 percent, CSS 21.3, TypeScript 15.2, Python 8.5, HTML 3.1" width="100%" />
+  </picture>
 </div>
 
-<br />
+<div align="center"><img src="./assets/bq-ribbon.svg" alt="" width="100%" /></div>
 
-<a id="sec-language-usage"></a>
 <div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/language-usage-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/language-usage.svg?v=9" /><img src="./assets/language-usage.svg?v=9" alt="Codebase Spectrum — Language Usage" width="100%" /></picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bq-projects-dark.svg?v=4" />
+    <img src="./assets/bq-projects.svg?v=4" alt="Featured projects: RuralDoc AI, CampusLink, Personal Portfolio" width="100%" />
+  </picture>
 </div>
 
-<br />
-
-<a id="sec-projects"></a>
-<div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects-header-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/projects-header.svg?v=9" /><img src="./assets/projects-header.svg?v=9" alt="Featured Projects" width="100%" /></picture>
-</div>
-
-<table width="100%">
-  <tr>
-    <td width="33.33%" align="center" valign="top">
-      <a href="https://ruraldoc-ai-qigo.onrender.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-ruraldoc-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-ruraldoc.svg?v=9" /><img src="./assets/project-ruraldoc.svg?v=9" alt="RuralDoc AI Live Deployment" width="100%" /></picture></a>
-      <br /><br />
-      <a href="https://github.com/DeekshaKriti07/RuralDoc-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-ruraldoc-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/repo-ruraldoc.svg?v=9" /><img src="./assets/repo-ruraldoc.svg?v=9" alt="GitHub Repo: DeekshaKriti07/RuralDoc-AI" width="100%" /></picture></a>
-    </td>
-    <td width="33.33%" align="center" valign="top">
-      <a href="https://campuslink-rz6d.onrender.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-campuslink-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-campuslink.svg?v=9" /><img src="./assets/project-campuslink.svg?v=9" alt="CampusLink Live Deployment" width="100%" /></picture></a>
-      <br /><br />
-      <a href="https://github.com/DeekshaKriti07/CampusLink"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-campuslink-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/repo-campuslink.svg?v=9" /><img src="./assets/repo-campuslink.svg?v=9" alt="GitHub Repo: DeekshaKriti07/CampusLink" width="100%" /></picture></a>
-    </td>
-    <td width="33.33%" align="center" valign="top">
-      <a href="https://deeksha-kriti-portfolio.onrender.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-portfolio-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-portfolio.svg?v=9" /><img src="./assets/project-portfolio.svg?v=9" alt="Personal Portfolio Live Website" width="100%" /></picture></a>
-      <br /><br />
-      <a href="https://github.com/DeekshaKriti07/Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-portfolio-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/repo-portfolio.svg?v=9" /><img src="./assets/repo-portfolio.svg?v=9" alt="GitHub Repo: DeekshaKriti07/Portfolio" width="100%" /></picture></a>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-<a id="sec-ai-pipeline"></a>
-<div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ai-pipeline-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/ai-pipeline.svg?v=9" /><img src="./assets/ai-pipeline.svg?v=9" alt="Agentic RAG and Edge AI Pipeline" width="100%" /></picture>
-</div>
-
-<br />
-
-<a id="sec-craft-pillars"></a>
-<div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/craft-pillars-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/craft-pillars.svg?v=9" /><img src="./assets/craft-pillars.svg?v=9" alt="Engineering Craft Pillars" width="100%" /></picture>
-</div>
-
-<br />
-
-<a id="sec-card"></a>
-<div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/card.svg?v=9" /><img src="./assets/card.svg?v=9" alt="Deeksha Kriti K Developer Folio Card" width="100%" /></picture>
-</div>
-
-<br />
-
-<a id="sec-say-hi"></a>
-<div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/say-hi-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/say-hi.svg?v=9" /><img src="./assets/say-hi.svg?v=9" alt="Connect — Let us collaborate" width="100%" /></picture>
-</div>
-
-<table width="100%">
-  <tr>
-    <td width="25%" align="center" valign="top">
-      <a href="https://github.com/DeekshaKriti07"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badge-github-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/badge-github.svg?v=9" /><img src="./assets/badge-github.svg?v=9" alt="GitHub @DeekshaKriti07" width="100%" /></picture></a>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <a href="https://www.linkedin.com/in/deeksha-kriti-988498391/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badge-linkedin-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/badge-linkedin.svg?v=9" /><img src="./assets/badge-linkedin.svg?v=9" alt="LinkedIn — deeksha-kriti" width="100%" /></picture></a>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <a href="https://deeksha-kriti-portfolio.onrender.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badge-portfolio-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/badge-portfolio.svg?v=9" /><img src="./assets/badge-portfolio.svg?v=9" alt="Personal Portfolio Website" width="100%" /></picture></a>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <a href="mailto:deekshakriti07@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badge-email-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/badge-email.svg?v=9" /><img src="./assets/badge-email.svg?v=9" alt="Email deekshakriti07@gmail.com" width="100%" /></picture></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://ruraldoc-ai-qigo.onrender.com/"><b>Open RuralDoc AI</b></a> &nbsp;|&nbsp;
+  <a href="https://deeksha-kriti-portfolio.onrender.com/"><b>Open my portfolio</b></a>
+</p>
 
 <br />
 
 <div align="center">
-  <a href="#sec-top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-bar-dark.svg?v=9" /><source media="(prefers-color-scheme: light)" srcset="./assets/footer-bar.svg?v=9" /><img src="./assets/footer-bar.svg?v=9" alt="Return to Top" width="100%" /></picture></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bq-pipeline-dark.svg?v=4" />
+    <img src="./assets/bq-pipeline.svg?v=4" alt="AI systems blueprint: client interface, API and tools, RAG memory, agentic LLM" width="100%" />
+  </picture>
+</div>
+
+<div align="center"><img src="./assets/bq-ribbon.svg" alt="" width="100%" /></div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bq-contact-dark.svg?v=4" />
+    <img src="./assets/bq-contact.svg?v=4" alt="Let's build something useful together. GitHub DeekshaKriti07, LinkedIn, portfolio, email" width="100%" />
+  </picture>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bq-footer-dark.svg?v=4" />
+    <img src="./assets/bq-footer.svg?v=4" alt="Thanks for stopping by. Last updated Dec 2, 2026." width="100%" />
+  </picture>
 </div>
